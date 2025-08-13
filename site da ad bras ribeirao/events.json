@@ -1,0 +1,94 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Culto de Natal",
+      "description": "Celebração especial do nascimento de Jesus Cristo com apresentações musicais e mensagem especial.",
+      "date": "2024-12-25",
+      "time": "19:00",
+      "location": "Templo Principal",
+      "category": "culto",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Vigília de Ano Novo",
+      "description": "Culto de gratidão pelo ano que se encerra e expectativa para o novo ano que se inicia.",
+      "date": "2024-12-31",
+      "time": "23:00",
+      "location": "Templo Principal",
+      "category": "vigilia",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "Escola Bíblica Dominical",
+      "description": "Estudo da Palavra de Deus para todas as idades. Venha crescer em conhecimento bíblico.",
+      "date": "2025-01-05",
+      "time": "09:00",
+      "location": "Salas de Aula",
+      "category": "ensino",
+      "featured": false
+    },
+    {
+      "id": 4,
+      "title": "Culto de Jovens",
+      "description": "Encontro especial para jovens com louvor contemporâneo e mensagem direcionada.",
+      "date": "2025-01-10",
+      "time": "19:30",
+      "location": "Salão de Jovens",
+      "category": "jovens",
+      "featured": false
+    },
+    {
+      "id": 5,
+      "title": "Conferência de Missões",
+      "description": "Três dias de ensino sobre missões com missionários convidados e desafios missionários.",
+      "date": "2025-01-15",
+      "time": "19:00",
+      "location": "Templo Principal",
+      "category": "conferencia",
+      "featured": true
+    },
+    {
+      "id": 6,
+      "title": "Culto de Oração",
+      "description": "Momento dedicado à oração e intercessão pela igreja, família e nação.",
+      "date": "2025-01-21",
+      "time": "19:30",
+      "location": "Templo Principal",
+      "category": "oracao",
+      "featured": false
+    },
+    {
+      "id": 7,
+      "title": "Encontro de Casais",
+      "description": "Momento especial para casais com dinâmicas, reflexões e fortalecimento matrimonial.",
+      "date": "2025-01-25",
+      "time": "19:00",
+      "location": "Salão Social",
+      "category": "casais",
+      "featured": false
+    },
+    {
+      "id": 8,
+      "title": "Culto de Cura e Libertação",
+      "description": "Culto especial com oração pelos enfermos e ministração de cura e libertação.",
+      "date": "2025-02-02",
+      "time": "19:00",
+      "location": "Templo Principal",
+      "category": "especial",
+      "featured": true
+    },
+    {
+      "id": 9,
+      "title": "Novo Evento",
+      "description": "Descrição opcional do evento",
+      "date": "2025-02-07",
+      "time": "20:00",
+      "location": "Templo Principal",
+      "category": "culto",
+      "featured": false
+    }
+  ]
+}
